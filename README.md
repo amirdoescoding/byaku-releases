@@ -1,10 +1,10 @@
 # byaku downloads
 
-Release builds of [byaku](https://byaku-eight.vercel.app), a macOS menu-bar app that warns you when someone
+Release builds of [byaku](https://trybyaku.vercel.app), a macOS menu-bar app that warns you when someone
 else is looking at your screen. This repo holds downloads only, no source.
 
 **Latest:** [`Byaku-arm64.zip`](https://github.com/amirdoescoding/byaku-releases/releases/latest/download/Byaku-arm64.zip)
-(Apple silicon, macOS 14 or later). Install steps are on the [site](https://byaku-eight.vercel.app).
+(Apple silicon, macOS 14 or later). Install steps are on the [site](https://trybyaku.vercel.app).
 
 Verify a download against the checksum published with each release:
 
